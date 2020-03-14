@@ -15,5 +15,10 @@ Welcome to the iHomeMirror-Turnkey wiki!
         <td align="center">Cowboysdude</td>
         <td align="left">Different providers for users to choose from. Shows current plus 3 day forecast. Mouseover shows forecast, with Air, UV, Humidity, Sunrise and Set.</td>
       </tr>
+<tr>
+        <td align="left"><a href="https://github.com/MarkNygaard/MMM-Rejseplanen</a></td>
+        <td align="center">poketcalculator</td>
+        <td align="left">See travel times from the danish site Rejseplanen.dk</td>
+      </tr>
     </tbody>
   </table>
