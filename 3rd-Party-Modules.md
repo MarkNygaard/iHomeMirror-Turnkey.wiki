@@ -1,5 +1,5 @@
 ## Module Authors
-There is always a need for more modules.  Check out the forums to see what people are requesting. If you have created an module, feel free to edit this page and add your module to the list. 
+There is always a need for more modules.  Check out the forums to see what people are requesting. If you have created an module, feel free to edit this page and add your module to the list.
 
 ### General Advice
 
@@ -13,13 +13,13 @@ Therefore, **we highly recommend you to include the following information in you
 - Whether the API/request require a key and the user limitations of those. (Is it free?)
 - What is the current development status (WIP, completed, maintained or abandoned)
 
-Surely this also help you get better recognition and feedback for your work. 
+Surely this also help you get better recognition and feedback for your work.
 
 ## Create your own module
 If you want to build your own modules, check out the [MagicMirror² Module Development Documentation](https://docs.magicmirror.builders/development/introduction.html).   When you're done, just edit this page and add your module to the list!
 
 ## 3rd party modules
-The following modules are created by their respective authors. 
+The following modules are created by their respective authors.
 
 ## Categories
 - [Development / Core MagicMirror](#development--core-magicmirror)
@@ -37,7 +37,7 @@ The following modules are created by their respective authors.
 
 |Title|Author|Description|
 |:-|:-:|:-|
-|[mmpm](https://github.com/Bee-Mar/mmpm) |Bee-Mar |The unofficial MagicMirror 3rd Party Package Manager. Automates searching, installation, removal, updating, and upgrading of MagicMirror modules.|
+|[test](https://github.com/Bee-Mar/mmpm) |Bee-Mar |The unofficial MagicMirror 3rd Party Package Manager. Automates searching, installation, removal, updating, and upgrading of MagicMirror modules.|
 |[MMM-Button](https://github.com/ptrbld/MMM-Button) |PtrBld |Use a button to hide or show different modules via a broadcast message.|
 |[MMM-Buttons](https://github.com/Jopyth/MMM-Buttons) |Jopyth |More complicated, but also more powerful: multiple buttons, configurable notifications, different actions on short and long press.|
 |[MMM-BurnIn](https://github.com/werthdavid/MMM-BurnIn) | werthdavid | A module that flickers the whole screen to prevent a burn-in effect on your display. |
@@ -124,8 +124,8 @@ The following modules are created by their respective authors.
 |[MMM-BMWConnected](https://github.com/hdurdle/MMM-BMWConnected)| [hdurdle](https://github.com/hdurdle) | Displays information about your BMW from the BMW Connected Drive API.
 |[MMM-Bubi](https://github.com/balassy/MMM-Bubi)| [balassy](https://github.com/balassy) | Displays the number of available bikes on the selected stations of the Budapest public bike system (aka MOL Bubi).
 |[MMM-Bysykkel](https://github.com/JonasTriki/MMM-Bysykkel)| [JonasTriki](https://github.com/JonasTriki) | Display the availability of the city bikes around in Norway from A to B. |
-|[MMM-Caltrain](https://github.com/zzhenney/MMM-Caltrain) | [Zac Henney](https://github.com/zzhenney) | Display departure times or estimated time to departure for the selected Caltrain station. | 
-|[MMM-CTA](https://github.com/NateDee/MMM-CTA)|[NateDee](https://github.com/NateDee)|Displays arrival times for the Chicago Transit Authority 'L' system buses and trains.| 
+|[MMM-Caltrain](https://github.com/zzhenney/MMM-Caltrain) | [Zac Henney](https://github.com/zzhenney) | Display departure times or estimated time to departure for the selected Caltrain station. |
+|[MMM-CTA](https://github.com/NateDee/MMM-CTA)|[NateDee](https://github.com/NateDee)|Displays arrival times for the Chicago Transit Authority 'L' system buses and trains.|
 |[MMM-DCMetroTrainTimes](https://github.com/AdamMoses-GitHub/MMM-DCMetroTrainTimes) |AdamMoses-GitHub |Displays the arrival time of trains to any station in the Washington DC subway metro system (WMATA) as well as incidents reported for any of the line colors.|
 |[MMM-DCMetroTimes](https://github.com/kyle-kelly/MMM-DCMetroTimes)|[Kyle Kelly](https://github.com/kyle-kelly)|A fork of [MMM-DCMetroTrainTimes](https://github.com/AdamMoses-GitHub/MMM-DCMetroTrainTimes) (above) that also displays arrival times for buses.|
 |[MMM-DVB](https://github.com/skastenholz/MMM-DVB) |skastenholz |Station monitor for the Dresden/Germany local transport (DVB) bus, tram and train system.|
@@ -300,7 +300,7 @@ The following modules are created by their respective authors.
 |[MMM-NOAA3](https://github.com/cowboysdude/MMM-NOAA3) |Cowboysdude |Different providers for users to choose from.  Shows current plus 3 day forecast. Mouseover shows forecast, with Air, UV, Humidity, Sunrise and Set.|
 |[MMM-NOAA3](https://github.com/cowboysdude/MMM-NOAA3) |[cowboysdude](https://github.com/cowboysdude) |Display of weather with a variety of config options and providers.  Shows current plus 3 day forecast|
 |[MMM-Netatmo](https://github.com/CFenner/MMM-Netatmo) |CFenner |Display your Netatmo in/outdoor weather station data on your MagicMirror.|
-|[MMM-OpenmapWeather](https://github.com/sathyarajv/MMM-OpenmapWeather) |SathyarajV | Display current weather as image based on the Openmap Weather API data with different formatting.| 
+|[MMM-OpenmapWeather](https://github.com/sathyarajv/MMM-OpenmapWeather) |SathyarajV | Display current weather as image based on the Openmap Weather API data with different formatting.|
 |[MMM-Pollen](https://github.com/vincep5/MMM-Pollen) |vincep5 |Display pollen.com information for your US zipcode|
 |[MMM-RBB-Weather](https://github.com/nkl-kst/MMM-RBB-Weather) |[nkl-kst](https://github.com/nkl-kst)|Display RBB weather data|
 |[MMM-RainFc](https://github.com/73cirdan/MMM-rainfc) |cirdan |2 hour Dutch rain forecast graph based on Buienradar|
@@ -337,8 +337,8 @@ The following modules are created by their respective authors.
 |[MMM-weatherforecast](https://github.com/jharttech/MMM-weatherforecast) |jharttech |This is a new version of the weather forecast module for MagicMirror. This one does not come as a default module. This version has been edited to allow the days of the week to span left to right, each with its own weather icon and details. Uses openweathermap.org API Key.|
 |[wuforecast](https://github.com/MattLugar/wuforecast) |MattLugar |Weather Underground Forecast Module Retrieves forecast from Weather Underground. Also adds a percentage probability of precipitation to forecast display.|
 |[MMM-RAIN-RADAR](https://github.com/jojoduquartier/MMM-RAIN-RADAR)|jojoDuQuartier| Displays a Precipitation Radar for your Location|
-|[MMM-MoonPhase](https://github.com/NolanKingdon/MMM-MoonPhase)| Nolan Kingdon | Presents the real-time moon phase | 
-|[MMM-yrWeather](https://github.com/wkra/MMM-yrWeather)| wkra | Display weather based on www.yr.no| 
+|[MMM-MoonPhase](https://github.com/NolanKingdon/MMM-MoonPhase)| Nolan Kingdon | Presents the real-time moon phase |
+|[MMM-yrWeather](https://github.com/wkra/MMM-yrWeather)| wkra | Display weather based on www.yr.no|
 
 
 ### Sports
@@ -430,7 +430,7 @@ The following modules are created by their respective authors.
 |[MMM-LCDControl](https://github.com/Txukie/MMM-LCDControl) |Txukie |Turns on or off a device connected to GPIO (in my case, an LCD screen) based on the input of a PIR device. Integrates nicely with MMM-Assistant (for voice control) and MMM-TelegramBot (for Telegram control).|
 |[MMM-Live-Stream-TV](https://github.com/mcintyrehh/MMM-Live-Stream-TV) |[mcintyrehh](https://github.com/mcintyrehh/) | Display HLS live feeds with Arduino powered channel changing!
 |[MMM-LocalVideoPlayer](https://github.com/RayTCosgrove/MMM-LocalVideoPlayer)|RayTCosgrove|A lightweight local video player for Magic Mirror.|
-|[MMM-Loxone](https://github.com/idoodler/MMM-Loxone) | idoodler| MMM-Loxone connects to your Loxone Miniserver and lets it communicate to your MagicMirror². | 
+|[MMM-Loxone](https://github.com/idoodler/MMM-Loxone) | idoodler| MMM-Loxone connects to your Loxone Miniserver and lets it communicate to your MagicMirror². |
 |[MMM-MicrosoftToDo](https://github.com/thobach/MMM-MicrosoftToDo/) |thobach |Displays your Microsoft To Do tasks on your mirror.|
 |[MMM-Modulebar](https://github.com/Snille/MMM-Modulebar/) | Snille | A module that adds touch buttons for showing/hiding other modules.|
 |[MMM-MPR121](https://github.com/PatriceG/MMM-MPR121) |PatriceG |Connects multiple touch (capacitive) buttons via a MPR121 touch controller to send notifications to other modules (based on MMM-Buttons)|
@@ -470,7 +470,7 @@ The following modules are created by their respective authors.
 |[MMM-PushBulletNotifications](https://github.com/basknol/MMM-PushBulletNotifications) |basknol | Display notifications from phone and PC and control your mirror using Pushbullet (API)|
 |[MMM-QRCode](https://github.com/MarinescuEvghenii/MMM-QRCode) |MarinescuEvghenii |Show QRCode image of encoded text.|
 |[MMM-Ring](https://github.com/DustinBryant/MMM-Ring) | Dustin Bryant | Displays a video stream of your Ring doorbell when someone rings your doorbell. |
-|[MMM-RPI-LED](https://github.com/idoodler/MMM-RPI-LED) | idoodler| Control the built in LEDs of your Raspberry Pi. | 
+|[MMM-RPI-LED](https://github.com/idoodler/MMM-RPI-LED) | idoodler| Control the built in LEDs of your Raspberry Pi. |
 |[MMM-RSS-FEED](https://github.com/Taolanoz/MMM-RSS-FEED) |taolanoz |Display any RSS feed|
 |[MMM-RTSPStream](https://github.com/shbatm/MMM-RTSPStream) |shbatm |Show RTSP video stream(s) from one or more security cameras.|
 |[MMM-RemoteCompliments](https://github.com/mitchelltmarino/MMM-RemoteCompliments)|mitchelltmarino |Provides seamless integration with Google Drive™ to display compliments and images from Drive on the MagicMirror² interface.|
