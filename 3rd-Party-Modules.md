@@ -40,4 +40,5 @@ The following modules are created by their respective authors.
 |[MMM-NOAA3](https://github.com/MarkNygaard/MMM-NOAA3) |Cowboysdude |Different providers for users to choose from. Shows current plus 3 day forecast. Mouseover shows forecast, with Air, UV, Humidity, Sunrise and Set.|
 |[MMM-Rejseplanen](https://github.com/MarkNygaard/MMM-Rejseplanen) |poketcalculator |See travel times from the danish site Rejseplanen.dk|
 |[MMM-Hue-Lights](https://github.com/michael5r/mmm-hue-lights) |[michael5r](https://github.com/michael5r) |Display the status of your Philips Hue lights and light groups on your Magic Mirror. Supports multiple view types and modes.|
-|[MMM-Sonos](https://github.com/MarkNygaard/MMM-Sonos.git) |CFenner |Display the currently playing track of your Sonos system.|
+|[MMM-Sonos](https://github.com/MarkNygaard/MMM-Sonos) |CFenner |Display the currently playing track of your Sonos system. Install Sonos-API as well to get this module to work.|
+|[Sonos-API](https://github.com/jishi/node-sonos-http-api) |jishi |Sonos API to get MMM-Sonos working.|
