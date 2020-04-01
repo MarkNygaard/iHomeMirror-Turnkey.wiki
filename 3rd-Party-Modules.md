@@ -42,3 +42,4 @@ The following modules are created by their respective authors.
 |[MMM-Hue-Lights](https://github.com/michael5r/mmm-hue-lights) |[michael5r](https://github.com/michael5r) |Display the status of your Philips Hue lights and light groups on your Magic Mirror. Supports multiple view types and modes.|
 |[MMM-Sonos](https://github.com/MarkNygaard/MMM-Sonos) |CFenner |Display the currently playing track of your Sonos system. Install Sonos-API as well to get this module to work.|
 |[MMM-COVID19-SPARKLINE](https://github.com/skelliam/MMM-COVID19-SPARKLINE) |skelliam |COVID19 data combined code of MMM-COVID19 by Jose Forte and MMM-COVID-19 by Seongnoh Sean Yi|
+|[MMM-homeassistant-sensors](https://github.com/leinich/MMM-homeassistant-sensors) |leinich |This module can display information from Home Assistant using the home assistant REST API.|
